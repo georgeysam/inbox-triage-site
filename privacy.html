@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox-Triage Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:42rem;margin:3rem auto;padding:0 1rem;line-height:1.6}</style>
+</head>
+<body>
+<h1>Inbox-Triage Privacy Policy</h1>
+<p>Last updated: December 11, 2026</p>
+
+<h2>Who uses this app</h2>
+<p>Inbox-Triage is a personal tool used only by its developer to manage the developer's own Gmail accounts. No other users are onboarded.</p>
+
+<h2>Data accessed</h2>
+<p>With the owner's consent, the app requests read-only access to Gmail (the <code>gmail.readonly</code> scope) to read message headers and content from the previous 24 hours.</p>
+
+<h2>How data is used</h2>
+<ul>
+<li>To produce summaries of recent messages and to suggest which are high priority.</li>
+<li>To identify marketing senders and show unsubscribe options.</li>
+</ul>
+<p>Data is used only to provide these features to the owner. It is not used for advertising, is not sold, and is not shared with third parties.</p>
+
+<h2>Processing and storage</h2>
+<ul>
+<li>Message content is sent to the Anthropic Claude API to generate summaries, except for senders the owner has marked as sensitive, whose content is never sent.</li>
+<li>Summaries and message metadata are stored in the owner's private Google Cloud project, accessible only to the owner.</li>
+<li>OAuth tokens are stored encrypted in Google Cloud.</li>
+<li>Activity logs record what the app did (counts, identifiers, timestamps, outcomes). They do not contain email subjects, bodies or summaries.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Humans do not read the owner's email except as needed for security, to comply with law, or with the owner's consent.</p>
+
+<h2>Retention and revoking access</h2>
+<p>The owner can delete stored data at any time and can revoke the app's access to any account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at <a href="https://github.com/georgeysam/inbox-triage-site/issues">github.com/georgeysam/inbox-triage-site</a>.</p>
+</body>
+</html>
